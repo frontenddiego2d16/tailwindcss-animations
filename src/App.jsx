@@ -1,11 +1,13 @@
+import { Spin } from "./components/Spin";
 import { Title } from "./components/Title";
 
 
 function App() {
   return (
-    <>
-      <Title />
-    </>
+    <section className="grid grid-cols-1 md:grid-cols-3 justify-items-center gap-12 p-12">
+      <Title text="Tailwind CSS Animations"/>
+      <Spin />
+    </section>
   )
 };
 
