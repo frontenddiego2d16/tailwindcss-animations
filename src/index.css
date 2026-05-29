@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+
+@theme {
+
+ --animate-skeleton-cyberpunk: cyberpunk-loading  5s ease-in-out infinite;
+
+  @keyframes cyberpunk-loading{
+    0% {
+      background-position: 200% 0;
+
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}
