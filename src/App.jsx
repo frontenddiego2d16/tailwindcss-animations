@@ -1,4 +1,5 @@
 import { Bounce } from "./components/Bounce";
+import { Pulse } from "./components/Pulse";
 import { Spin } from "./components/Spin";
 import { Title } from "./components/Title";
 
@@ -9,6 +10,7 @@ function App() {
       <Title text="Tailwind CSS Animations" />
       <Spin />
       <Bounce />
+      <Pulse />
     </section>
   )
 };
