@@ -1,4 +1,5 @@
 import { Bounce } from "./components/Bounce";
+import { Ping } from "./components/Ping";
 import { Pulse } from "./components/Pulse";
 import { Spin } from "./components/Spin";
 import { Title } from "./components/Title";
@@ -11,6 +12,7 @@ function App() {
       <Spin />
       <Bounce />
       <Pulse />
+      <Ping />
     </section>
   )
 };
