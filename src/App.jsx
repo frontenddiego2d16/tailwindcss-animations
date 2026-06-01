@@ -1,4 +1,5 @@
 import { Bounce } from "./components/Bounce";
+import { HoverEffect } from "./components/HoverEffect";
 import { Ping } from "./components/Ping";
 import { Pulse } from "./components/Pulse";
 import { Spin } from "./components/Spin";
@@ -13,6 +14,7 @@ function App() {
       <Bounce />
       <Pulse />
       <Ping />
+      <HoverEffect />
     </section>
   )
 };
