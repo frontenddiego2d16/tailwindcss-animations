@@ -3,15 +3,45 @@
 
 @theme {
 
- --animate-skeleton-cyberpunk: cyberpunk-loading  5s ease-in-out infinite;
+  --animate-skeleton-cyberpunk: cyberpunk-loading 5s ease-in-out infinite;
 
-  @keyframes cyberpunk-loading{
+  @keyframes cyberpunk-loading {
     0% {
       background-position: 200% 0;
 
     }
+
     100% {
       background-position: -200% 0;
     }
   }
+
+  /* 
+  --animate-bounceLow: bounceLow 1s infinite;
+
+  @keyframes bounceLow {
+
+    0%,
+    100% {
+      transform: translateY(0)
+    }
+
+    50% {
+      transform: translateY(25%)
+    }
+  } */
+  /* 
+  --animate-shadow: shadow 2s infinite ease-in-out;
+
+  @keyframes shadow {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 0.3;
+    }
+    50% {
+      transform: scale(0.6);
+      opacity: 0.1;
+    }
+  } */
 }
