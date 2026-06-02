@@ -1,9 +1,10 @@
+import { Container } from "../Container";
 import { Title } from "../Title";
 
 
 const HoverEffect = () => {
   return (
-    <section className="flex flex-col gap-6 items-center">
+    <Container>
       <Title text="Hover Effect" />
 
       <button className="bg-sky-300 shadow-[0px_0px_32px] shadow-sky-500 text-black font-semibold px-5 py-3 rounded-lg transition-all duration-300 hover:scale-110 animate-pulse hover:animate-none cursor-pointer">
@@ -18,7 +19,7 @@ const HoverEffect = () => {
       ">
         Smooth Color Transition
       </div>
-    </section>
+    </Container>
   )
 }
 

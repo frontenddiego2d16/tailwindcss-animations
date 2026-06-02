@@ -8,7 +8,7 @@ import { Title } from "./components/Title";
 
 function App() {
   return (
-    <section className="grid grid-cols-1 md:grid-cols-3 justify-items-center gap-12 p-12">
+    <section className="grid grid-cols-1 md:grid-cols-3 justify-items-center gap-16 p-12">
       <Title text="Tailwind CSS Animations" />
       <Spin />
       <Bounce />
